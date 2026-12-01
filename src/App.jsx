@@ -1,4 +1,4 @@
-import {useEffect, useState} from "react";
+import {useEffect} from "react";
 import {useTelegram} from "./hooks/useTelegram";
 import Main from "./components/Main/Main";
 import Account from "./components/Account/Account";
@@ -29,7 +29,6 @@ import Status from "./components/Wallet/Withdraw/Status";
 import Deposit from "./components/Wallet/Deposit/Deposit";
 import QrPage from "./components/Wallet/Deposit/Qr";
 import Layout from "./components/Layout/Layout";
-import {getNetworks, getTokens, getTokensIcon, getTotalBalance, getTransactionHistory, getUserInfo} from "./api/api";
 import {
     createBrowserRouter,
     RouterProvider,
@@ -37,8 +36,7 @@ import {
 import './App.scss';
 
 function App() {
-    console.log(window.Telegram.WebApp);
-    const {tg, user} = useTelegram();
+    const {tg} = useTelegram();
 
     useEffect(() => {
         tg.ready();
@@ -46,33 +44,7 @@ function App() {
         if (tg.expand) {
             tg.expand();
         }
-    }, [])
-
-    useEffect(() => {
-        getUserInfo(user ? user.id : 1712578669).then((response) => {
-            console.log(response);
-        })
-
-        getTotalBalance(user ? user.id : 1712578669).then((response) => {
-            console.log(response);
-        })
-
-        getTransactionHistory(user ? user.id : 1712578669).then((response) => {
-            console.log(response);
-        })
-
-       /* getTokensIcon().then((response) => {
-            console.log(response);
-        })*/
-
-        getNetworks().then((response) => {
-            console.log(response);
-        })
-
-       /* getTokens().then((response) => {
-            console.log(response);
-        })*/
-    }, []);
+    }, [tg]);
 
     const router = createBrowserRouter([
         {

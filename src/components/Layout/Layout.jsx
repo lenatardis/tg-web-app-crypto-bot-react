@@ -1,6 +1,7 @@
 import React from "react";
 import { Outlet } from "react-router-dom";
 import Navigation from "../Navigation/Navigation";
+import DemoBanner from "../Common/DemoBanner/DemoBanner";
 import { useLocation } from 'react-router-dom';
 
 const Layout = () => {
@@ -16,6 +17,7 @@ const Layout = () => {
 
     return (
         <div className={`inner-wrap ${showNav ? '' : 'no-padding'}`}>
+            <DemoBanner />
             <Outlet />
             {showNav && <Navigation />}
         </div>
