@@ -1,0 +1,26 @@
+import {fileURLToPath, URL} from 'node:url';
+import {defineConfig} from 'vite';
+import react from '@vitejs/plugin-react';
+
+export default defineConfig({
+    plugins: [react()],
+    resolve: {
+        alias: {
+            // SCSS files import shared partials as 'src/components/...'
+            src: fileURLToPath(new URL('./src', import.meta.url)),
+        },
+    },
+    css: {
+        preprocessorOptions: {
+            scss: {
+                // The styles still use Sass @import; silence its deprecation noise
+                silenceDeprecations: ['import', 'global-builtin'],
+            },
+        },
+    },
+    build: {
+        outDir: 'build',
+        // Single bundle is ~175 kB gzipped (same as the CRA build); fine for this app
+        chunkSizeWarningLimit: 600,
+    },
+});
