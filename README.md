@@ -34,7 +34,7 @@ Front-end of a crypto wallet bot, built as a **Telegram Mini App** that opens in
 
 ## How it's built
 
-React 18 · Redux Toolkit · React Router 6 (lazy-loaded routes) · SCSS modules · MUI date fields · Vite · Vitest · [Telegram Mini Apps API](https://core.telegram.org/bots/webapps)
+React 18 · Redux Toolkit · React Router 7 (lazy-loaded routes) · SCSS modules · MUI date fields · Vite · Vitest · [Telegram Mini Apps API](https://core.telegram.org/bots/webapps)
 
 - **One demo data model.** `src/data/market.js` holds fictional coin prices; every rate, total and balance value in the app is derived from it, so all screens agree. Balances, orders and transactions live in the Redux store (`src/store/user-slice.js`), and actions like `placeOrder`, `executeExchange` and `withdraw` update them.
 - **Telegram integration.** `index.html` loads `telegram-web-app.js`; the `useTelegram` hook wraps `window.Telegram.WebApp`. The app calls `ready()` and `expand()` on start, opens Telegram's native QR scanner, and sizes itself to Telegram's visible viewport (`--tg-viewport-stable-height`, falling back to `100dvh` in browsers).
