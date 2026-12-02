@@ -6,7 +6,7 @@ Front-end of a crypto wallet bot, built as a **Telegram Mini App** (Web App) tha
 
 ## Live
 
-- **In Telegram:** the bot opens this app from its menu button. It's served from [velvety-nasturtium-4d32fc.netlify.app](https://velvety-nasturtium-4d32fc.netlify.app)
+- **In Telegram:** [@avreactbot](https://t.me/avreactbot) opens this app. It's served from [velvety-nasturtium-4d32fc.netlify.app](https://velvety-nasturtium-4d32fc.netlify.app)
 - **In a browser, no Telegram needed:** [lenatardis.github.io/wallet-bot-demo](https://lenatardis.github.io/wallet-bot-demo/) ([source](https://github.com/lenatardis/wallet-bot-demo))
 
 ## Screens
