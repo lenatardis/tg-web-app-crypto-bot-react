@@ -1,3 +1,4 @@
+/// <reference types="vitest/config" />
 import {fileURLToPath, URL} from 'node:url';
 import {defineConfig} from 'vite';
 import react from '@vitejs/plugin-react';
@@ -20,5 +21,9 @@ export default defineConfig({
     },
     build: {
         outDir: 'build',
+    },
+    test: {
+        include: ['src/**/*.test.js'],
+        environment: 'node',
     },
 });
