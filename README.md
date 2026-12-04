@@ -1,6 +1,6 @@
 # Wallet Bot: Telegram Mini App
 
-[![CI](https://github.com/lenatardis/tg-web-app-react/actions/workflows/ci.yml/badge.svg)](https://github.com/lenatardis/tg-web-app-react/actions/workflows/ci.yml)
+[![CI](https://github.com/lenatardis/tg-web-app-crypto-bot-react/actions/workflows/ci.yml/badge.svg)](https://github.com/lenatardis/tg-web-app-crypto-bot-react/actions/workflows/ci.yml)
 
 Front-end of a crypto wallet bot, built as a **Telegram Mini App** that opens inside Telegram: wallet balances, deposits and withdrawals, coin exchange, spot trading and history.
 
